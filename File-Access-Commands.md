@@ -1,6 +1,6 @@
 # OpenToRead
 ### Syntax:
-OpenToRead(archiveFilename as string, password as string) as integer
+OpenToRead(archiveFileName as string, password as string) as integer
 ### Description:
 Opens an existing archive in read mode using the given password.
 The password can be an empty string.
@@ -14,7 +14,7 @@ An archive ID if the operation succeeds; otherwise 0.
 
 # OpenToWrite
 ### Syntax:
-OpenToWrite(archiveFilename as string, password as string) as integer
+OpenToWrite(archiveFileName as string, password as string) as integer
 ### Description:
 Opens an existing archive in write mode using the given password.
 The password can be an empty string.
