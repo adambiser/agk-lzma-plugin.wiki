@@ -1,5 +1,6 @@
 # Getting Started
 * [[Home]]
+* [[Known Issues]]
 
 # Command Reference
 * [[File Access Commands]]
