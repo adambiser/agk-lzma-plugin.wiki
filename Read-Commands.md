@@ -43,6 +43,23 @@ Otherwise 0.
 * If there is an error extracting the data.
 * If an image cannot be created from the memblock data.
 
+# GetItemAsImageAtlas
+### Syntax:
+GetItemAsImageAtlas(archiveID as integer, imageItemName as string, subImagesItemName as string) as integer
+### Description:
+Generates an image atlas from an image item and a subimages item.
+
+_NOTE: Currently both items are extracted as files into the write folder, the image is loaded from these files, and the files are deleted._
+### Returns:
+The ID of the atlas image created from the extracted data if the operation succeeds.
+Otherwise 0.
+### PluginError:
+* If given an invalid archive ID.
+* If an item with either given name does not exist in the archive.
+* If there is an error extracting the data.
+* If an image cannot be created from the memblock data.
+* If there is an error writing the temporary files.
+
 # GetItemAsMeshObject
 ### Syntax:
 GetItemAsMeshObject(archiveID as integer, itemName as string) as integer
