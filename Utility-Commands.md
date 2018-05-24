@@ -1,9 +1,9 @@
-# MoveFileFromWritePathToReadPath
+# MoveFileToReadPath
 ### Syntax:
-MoveFileFromWritePathToReadPath(fileName as string) as integer
+MoveFileToReadPath(fileName as string) as integer
 ### Description:
 Moves a file from the write path into the read path.
-The raw prefix is NOT supported.
+The raw prefix is supported.
 This command cannot be used when debugging because the read path is the interpreter's EXE path instead of the development folder.
 ### Returns:
 1 if the move succeeds; otherwise 0.
